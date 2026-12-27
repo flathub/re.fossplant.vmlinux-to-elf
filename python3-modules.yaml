@@ -19,8 +19,8 @@ sources:
       type: pypi
       name: minilzo
   - type: file
-    url: https://files.pythonhosted.org/packages/1d/6f/d28cb32e86c75c89ee18cab76178d7ee32ef276ff298a4555eed8713d5ec/peewee-4.5.4-py3-none-any.whl
-    sha256: 813a5241a495cdc6fbd55b169d381491cd0062cdc82ccda05a9d8f51f69607d0
+    url: https://files.pythonhosted.org/packages/5e/1b/6f6b1726d55b1a431c1110f1ac80f04e58e990bf68d80bad090f40d0f487/peewee-4.5.5-py3-none-any.whl
+    sha256: d6afbc403a1eef3255aa84ce048758287585f0a167735ba8de381ee7a67f17ff
     x-checker-data:
       type: pypi
       name: peewee
